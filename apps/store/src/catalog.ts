@@ -30,7 +30,7 @@ export const products: readonly Product[] = [
 		name: 'Syphon',
 		category: 'apps',
 		format: 'Mac, iPhone and iPad',
-		summary: 'Sample plug-ins, MIDI synths or recordings. Export WAV and AIFF samples or a mapped SFZ or Decent Sampler instrument.',
+		summary: 'Turn synth patches and recordings into instruments for your sampler.',
 		media: {
 			kind: 'image', src: syphonImage.src, srcSet: syphonImage.srcSet.attribute, treatment: 'syphon',
 			width: syphonPreview.width, height: syphonPreview.height,
