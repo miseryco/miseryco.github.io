@@ -21,7 +21,7 @@
 }
 
 .not-found-header { font-size: 2rem; }
-.not-found-header a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.not-found-header a { display: inline-block; line-height: 2.75rem; text-decoration: none; }
 .not-found-header a:hover { text-decoration: underline; }
 
 .not-found-content { margin-block: auto; padding-block: 3rem; }

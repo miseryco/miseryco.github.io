@@ -48,8 +48,32 @@ summary:focus-visible {
 	outline-offset: 0.2em;
 }
 
+/* The wordmark's "CO" is a discretionary ligature. Request it here, because
+   the `font` shorthand resets font-feature-settings on any ancestor that uses it. */
 .co {
 	text-transform: uppercase;
+	font-feature-settings: 'dlig' 1;
+}
+
+.site-nav {
+	display: flex;
+	gap: 1.5rem;
+	font: 0.875rem / 1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	letter-spacing: normal;
+	text-shadow: none;
+}
+
+.site-nav a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	color: color-mix(in srgb, currentColor 70%, transparent);
+	text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current] {
+	color: inherit;
 }
 
 .brand-background {

@@ -1,11 +1,34 @@
 @import '@misery/brand/fonts/site.css';
 @import '@misery/brand/styles.css';
 
+/* The navigation sits in what was the body's top padding. */
+body {
+	padding-block: 0;
+}
+
+.site-header,
 main {
 	position: relative;
 	z-index: 1;
-	margin: auto;
+	width: 100%;
 	max-width: 80rem;
+}
+
+.site-header {
+	display: flex;
+	justify-content: flex-end;
+	margin-inline: auto;
+}
+
+main {
+	margin: auto;
+	padding-block: calc(1em - 2.75rem) 1em;
+}
+
+@media screen and (max-width: 60rem) {
+	main {
+		padding-block: 0.5rem 0;
+	}
 }
 
 .first-line > * {

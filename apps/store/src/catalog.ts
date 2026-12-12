@@ -2,10 +2,10 @@ import { getImage } from 'astro:assets';
 import type { Product } from './catalog-model';
 import swivelOverview from './assets/swivel-overview.webp';
 import syphonPreview from './assets/syphon-preview.webp';
-import workshopPreview from './assets/jd08-workshop-preview.webp';
+import toolkitPreview from './assets/jd08-toolkit-preview.webp';
 
-const [swivelImage, syphonImage, workshopImage] = await Promise.all(
-	[swivelOverview, syphonPreview, workshopPreview].map(src => getImage({
+const [swivelImage, syphonImage, toolkitImage] = await Promise.all(
+	[swivelOverview, syphonPreview, toolkitPreview].map(src => getImage({
 		src, width: Math.min(720, src.width), widths: [360, 720, 1080].filter(width => width < src.width).concat(src.width),
 		format: 'webp', quality: 80,
 	})),
@@ -40,14 +40,14 @@ export const products: readonly Product[] = [
 		destination: { href: 'https://misery.co/syphon/', label: 'View product' },
 	},
 	{
-		id: 'jd08-workshop',
-		name: 'JD-08 Workshop',
+		id: 'jd08-toolkit',
+		name: 'JD-08 Toolkit',
 		category: 'apps',
 		format: 'Mac app',
 		summary: 'A patch editor and librarian for exploring and organizing your JD-08.',
 		media: {
-			kind: 'image', src: workshopImage.src, srcSet: workshopImage.srcSet.attribute, treatment: 'workshop',
-			width: workshopPreview.width, height: workshopPreview.height,
+			kind: 'image', src: toolkitImage.src, srcSet: toolkitImage.srcSet.attribute, treatment: 'toolkit',
+			width: toolkitPreview.width, height: toolkitPreview.height,
 			alt: 'JD-08 Toolkit’s patch library beside the synth editor, with Tone A’s filter envelope open.',
 		},
 		status: 'listed',
