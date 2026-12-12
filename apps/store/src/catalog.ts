@@ -58,39 +58,27 @@ export const products: readonly Product[] = [
 		name: 'Quiet Cartographies',
 		category: 'presets',
 		format: 'JD-08 · 24 presets',
-		summary: 'Slowly changing harmony and weathered electronic textures for the JD-08.',
+		summary: '24 ambient presets. Slowly changing harmony and weathered textures.',
 		media: { kind: 'cover', palette: 'moss', title: 'Quiet Cartographies', edition: '24 ambient presets' },
 		status: 'placeholder',
-		details: [
-			'A collection of 24 ambient presets for the Roland JD-08.',
-			'The final download format, price, and installation instructions are still to be confirmed.',
-		],
 	},
 	{
 		id: 'living-architecture',
 		name: 'Living Architecture',
 		category: 'presets',
 		format: 'JD-08 · 24 presets',
-		summary: 'A collection of 24 four-tone sounds for the JD-08.',
+		summary: '24 sounds built from four tones, with individually voiced progressions.',
 		media: { kind: 'cover', palette: 'clay', title: 'Living Architecture', edition: '24 four-tone sounds' },
 		status: 'placeholder',
-		details: [
-			'24 JD-08 sounds built from four tones, with individually voiced progressions in the source collection.',
-			'The final download format, price, and installation instructions are still to be confirmed.',
-		],
 	},
 	{
 		id: 'velvet-constellations',
 		name: 'Velvet Constellations',
 		category: 'presets',
 		format: 'JD-08 · 24 presets',
-		summary: 'Four-tone pads across six families of JD-08 sounds.',
+		summary: '24 four-tone pads across six families of JD-08 sounds.',
 		media: { kind: 'cover', palette: 'violet', title: 'Velvet Constellations', edition: '24 four-tone pads' },
 		status: 'placeholder',
-		details: [
-			'A collection of 24 four-tone pads in six families for the Roland JD-08.',
-			'The final download format, price, and installation instructions are still to be confirmed.',
-		],
 	},
 ];
 

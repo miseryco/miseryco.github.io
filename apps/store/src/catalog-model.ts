@@ -19,5 +19,5 @@ export type Product = {
 	media: ProductMedia;
 } & (
 	| { status: 'listed'; destination: { href: string; label: string } }
-	| { status: 'placeholder'; details: readonly string[] }
+	| { status: 'placeholder' }
 );

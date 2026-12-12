@@ -1,8 +1,8 @@
 import type { Product } from './catalog-model';
 
-function Arrow({ direction = 'right' }: { direction?: 'right' | 'down' }) {
+function Arrow() {
 	return (
-		<svg className={`arrow arrow-${direction}`} viewBox="0 0 24 24" aria-hidden="true">
+		<svg className="arrow" viewBox="0 0 24 24" aria-hidden="true">
 			<path d="M5 12h14m-6-6 6 6-6 6" />
 		</svg>
 	);
@@ -62,15 +62,7 @@ export function ProductCard({ product }: { product: Product }) {
 					<a className="product-action" href={product.destination.href} aria-label={`View ${product.name}`}>
 						{product.destination.label}<Arrow />
 					</a>
-				) : (
-					<details className="product-details">
-						<summary className="product-action" aria-label={`Preview ${product.name} details`}>Preview details<Arrow direction="down" /></summary>
-						<div className="details-copy">
-							{product.details.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
-							<p className="availability-note">Not available to buy yet.</p>
-						</div>
-					</details>
-				)}
+				) : null}
 			</div>
 		</article>
 	);

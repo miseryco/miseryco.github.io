@@ -26,11 +26,10 @@ body {
 }
 
 ::selection { color: var(--store-ink); background: #efb4b2; }
-summary { font: inherit; }
-summary, a { -webkit-tap-highlight-color: transparent; }
+a { -webkit-tap-highlight-color: transparent; }
 a { text-underline-offset: 0.2em; }
 a:hover { color: inherit; }
-a:focus-visible, summary:focus-visible {
+a:focus-visible {
 	outline: 2px solid currentColor;
 	outline-offset: 4px;
 }
@@ -128,6 +127,9 @@ main { padding-block: 0.75rem 4rem; }
 #jd08-toolkit-name { background-image: url('./assets/jd08-toolkit-icon.webp'); }
 .product-format { margin: 0.375rem 0 0; font-size: 0.75rem; color: var(--store-muted); }
 .product-summary { margin: 0.875rem 0 1.25rem; color: var(--store-muted); font-size: 0.875rem; line-height: 1.5; }
+/* Upcoming products have no action row, so their card ends after the summary. */
+.product-summary:last-child { margin-bottom: 0; }
+.product-body:not(:has(.product-action)) { min-height: 0; }
 .product-action {
 	display: flex;
 	align-items: center;
@@ -141,19 +143,10 @@ main { padding-block: 0.75rem 4rem; }
 	text-decoration: none;
 	font-size: 0.8125rem;
 	font-weight: 600;
-	cursor: pointer;
-	list-style: none;
 }
 .product-action:hover { color: #7b302c; }
-.product-action::-webkit-details-marker { display: none; }
 .arrow { flex-shrink: 0; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.arrow-down { transform: rotate(90deg); }
-.product-details { margin-top: auto; }
-.product-details[open] .arrow-down { transform: rotate(-90deg); }
-.details-copy { padding-top: 0.5rem; font-size: 0.8125rem; line-height: 1.6; color: var(--store-muted); }
-.details-copy p { margin: 0 0 0.75rem; }
-.details-copy p:last-child { margin-bottom: 0; }
-.availability-note { color: var(--store-ink); font-weight: 600; }
+
 @media (max-width: 64rem) {
 	.product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
